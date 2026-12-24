@@ -27,7 +27,8 @@
         ["YILS-LIN/short-video-factory", "Batch product-marketing shorts, desktop app"],
         ["Anil-matcha/AI-Youtube-Shorts-Generator", "Long YouTube video to vertical clips"],
         ["xixihhhh/clipforge", "One product photo to a selling short video"],
-        ["Anil-matcha/Open-AI-UGC", "AI UGC-style videos with avatars"]
+        ["Anil-matcha/Open-AI-UGC", "AI UGC-style videos with avatars"],
+        ["AL-Global-Org/martllm", "One product photo or prompt in, product images and 5-second product clips out, with a price quote before each call"]
       ]
     },
     {
@@ -46,7 +47,7 @@
         ["meituan-longcat/LongCat-Video", "Meituan's long-video model"],
         ["SkyworkAI/SkyReels-V2", "Long-form film generation"],
         ["Tencent-Hunyuan/HunyuanVideo-1.5", "Lighter HunyuanVideo for smaller GPUs"],
-        ["genmoai/mochi", "Genmo's open video model"]
+        ["NVlabs/GENMO", "Genmo's open video model"]
       ]
     },
     {
